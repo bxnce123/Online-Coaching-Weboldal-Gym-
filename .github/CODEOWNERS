@@ -1,0 +1,19 @@
+# Ki felel az egyes mappákért (a GitHub a fájlnézetben „Owned by” jelzéssel mutatja,
+# és a pull requesteknél automatikusan őt kéri fel ellenőrzőnek).
+
+# Frontend – Németh Bence
+/frontend/      @bxnce123
+
+# Backend és a repó gyökérfájljai – Szabó Vince
+/backend/       @szavince
+/README.md      @szavince
+/.gitignore     @szavince
+
+# Adatbázis – Vass Dániel László
+/database/      @xDanielVassx
+
+# Közös dokumentáció és prezentáció – mindhárman
+/docs/          @bxnce123 @szavince @xDanielVassx
+/prezentacio/   @bxnce123 @szavince @xDanielVassx
+/CSAPAT.md      @bxnce123 @szavince @xDanielVassx
+/.github/       @bxnce123 @szavince @xDanielVassx
